@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "archiver": "^2.1.0",
-    "aws-sdk": "^2.177.0",
+    "aws-sdk": "^2.1576.0",
     "globby": "^7.1.1",
     "hops-config": "10.4.0",
     "prompt": "^1.0.0",
